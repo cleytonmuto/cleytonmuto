@@ -26,7 +26,7 @@
   </tr>
   <tr>
     <td align="center"><b>Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,express,python,django,java,spring,maven,hibernate&theme=dark" alt="Backend" /></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express,python,flask,fastapi,java,spring,maven,hibernate&theme=dark" alt="Backend" /></td>
   </tr>
   <tr>
     <td align="center"><b>Databases</b></td>
@@ -38,7 +38,7 @@
   </tr>
   <tr>
     <td align="center"><b>Tools</b></td>
-    <td><img src="https://skillicons.dev/icons?i=git,docker,linux,postman,vscode,eclipse&theme=dark" alt="Tools" /></td>
+    <td><img src="https://skillicons.dev/icons?i=git,docker,linux,vscode,eclipse&theme=dark" alt="Tools" /></td>
   </tr>
 </table>
 
